@@ -1,13 +1,56 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.dark-mode {
+  background-color: #0f0f0f !important;
+  color: #f1f1f1 !important;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.dark-mode header,
+.dark-mode aside,
+.dark-mode main,
+.dark-mode .bg-white {
+  background-color: #0f0f0f !important;
+  color: #f1f1f1 !important;
 }
+
+.dark-mode .bg-gray-50,
+.dark-mode .bg-gray-100 {
+  background-color: #272727 !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-mode .bg-gray-200 {
+  background-color: #3f3f3f !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-mode .hover\:bg-gray-100:hover,
+.dark-mode .hover\:bg-gray-200:hover {
+  background-color: #383838 !important;
+}
+
+.dark-mode .text-gray-900,
+.dark-mode .text-gray-800,
+.dark-mode .text-gray-700 {
+  color: #f1f1f1 !important;
+}
+
+.dark-mode .text-gray-600,
+.dark-mode .text-gray-500 {
+  color: #aaaaaa !important;
+}
+
+.dark-mode .border-gray-100,
+.dark-mode .border-gray-200,
+.dark-mode .border-gray-300 {
+  border-color: #303030 !important;
+}
+
+.dark-mode input {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+  border-color: #303030 !important;
+}
+
